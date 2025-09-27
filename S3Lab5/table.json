@@ -1,0 +1,17 @@
+{
+    "max_quantity": 3,
+    "things": [
+        {
+            "cost": 100,
+            "name": "thing1"
+        },
+        {
+            "cost": 200,
+            "name": "thing2"
+        },
+        {
+            "cost": 300,
+            "name": "thing3"
+        }
+    ]
+}
